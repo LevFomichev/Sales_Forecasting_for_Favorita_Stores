@@ -1,0 +1,9 @@
+# CatBoost информация
+catboost_info/
+
+# Файлы в папке data
+data/holidays_events.zip
+data/train.zip
+
+# Но сама папка data не игнорируется
+!data/
